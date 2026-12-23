@@ -15,7 +15,7 @@ GitHub → Vercel (framework Vite, build `npm run build`, output `dist`).
 When Milly has a domain, add it under Domains and update `SITE_URL` in `src/data/business.js`.
 
 ## Before launch (confirm with Milly)
-1. **Forms are in demo mode** (`LEADS_LIVE = false` in `src/lib/sendLead.js`). Nothing is sent;
+1. **Forms are live** (Dec 23): leads go through reviewsend-leads (`milly-miles-trucking` client) to Jamilcc@millymilestllc.com.
    visitors are told to call/text or book online. To go live: add `milly-miles-trucking` to
    `clients.js` in the reviewsend-leads Vercel project (`to` = Milly's email, `origins` = every
    domain incl. the .vercel.app URL), redeploy it, then set `LEADS_LIVE = true`.

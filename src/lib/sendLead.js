@@ -4,7 +4,7 @@
 // DEMO MODE: LEADS_LIVE is false until Milly approves the site and his email is
 // added to the `milly-miles-trucking` client in reviewsend-leads/clients.js.
 // While false, nothing is sent and the form tells visitors to call or text.
-export const LEADS_LIVE = false
+export const LEADS_LIVE = true
 export const SITE_KEY = 'milly-miles-trucking'
 const ENDPOINT = 'https://reviewsend-leads.vercel.app/api/lead'
 const loadedAt = Date.now()
