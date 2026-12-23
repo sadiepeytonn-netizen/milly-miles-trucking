@@ -44,6 +44,7 @@ export default function Footer() {
             <a href={business.phoneHref}><Icon name="phone" /> {business.phone}</a>
             <a href={business.smsHref}><Icon name="sms" /> Text photos for a quote</a>
             <a href={business.bookingUrl} target="_blank" rel="noopener"><Icon name="calendar" /> Book online</a>
+            <a href={`mailto:${business.email}`}><Icon name="mail" /> {business.email}</a>
             <span><Icon name="clock" /> Mon–Fri 8 AM–5 PM<br />Sat &amp; Sun 8 AM–2 PM</span>
             <span><Icon name="pin" /> Based in Stafford, VA</span>
           </address>

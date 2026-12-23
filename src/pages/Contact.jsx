@@ -17,6 +17,7 @@ export default function Contact() {
             <a href={business.bookingUrl} target="_blank" rel="noopener" className="contact-tile contact-tile--accent"><Icon name="calendar" /><span><strong>Book online</strong>Pick a time that works</span></a>
             <div className="contact-tile"><Icon name="clock" /><span><strong>Hours</strong>{business.hours.map(h => <span key={h.label} className="block">{h.label}: {h.text}</span>)}</span></div>
             <div className="contact-tile"><Icon name="cash" /><span><strong>Payment</strong>{business.payments.join(', ')}</span></div>
+            <a href={`mailto:${business.email}`} className="contact-tile"><Icon name="mail" /><span><strong>Email</strong>{business.email}</span></a>
             <a href={business.instagramUrl} target="_blank" rel="noopener" className="contact-tile"><Icon name="instagram" /><span><strong>Instagram</strong>@millymiles_trucking</span></a>
             <div className="map">
               <iframe title="Milly Miles Trucking on Google Maps" loading="lazy" referrerPolicy="no-referrer-when-downgrade"

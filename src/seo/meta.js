@@ -29,6 +29,8 @@ const localBusiness = () => ({
   description: `Milly Miles Trucking is a junk removal and hauling company based in Stafford, Virginia, serving Stafford, Fredericksburg, Spotsylvania, Woodbridge and Prince William County, Fairfax County, Alexandria, Arlington, Loudoun County and Richmond since ${business.since}. Junk removal, furniture and appliance removal, garage, basement, attic and estate cleanouts, construction debris, yard and storm debris, shed and hot tub removal, curbside pickup, deliveries and moving help.`,
   slogan: business.slogan,
   telephone: PHONE_E164,
+  email: business.email,
+  founder: { '@type': 'Person', name: 'Jamil', alternateName: 'Milly' },
   foundingDate: String(business.since),
   priceRange: '$$',
   paymentAccepted: business.payments.join(', '),

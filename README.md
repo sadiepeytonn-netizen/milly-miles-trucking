@@ -19,14 +19,10 @@ When Milly has a domain, add it under Domains and update `SITE_URL` in `src/data
    visitors are told to call/text or book online. To go live: add `milly-miles-trucking` to
    `clients.js` in the reviewsend-leads Vercel project (`to` = Milly's email, `origins` = every
    domain incl. the .vercel.app URL), redeploy it, then set `LEADS_LIVE = true`.
-2. **Email**: not published yet (`email` in `business.js`).
-3. **Owner name**: the site says "Milly". Confirm how he wants to be named (Jamil? both?).
-4. **Black-owned**: taken from his Google Business Profile attribute. Confirm he wants it on the site.
-5. **Dump trailer rental**: listed without prices. Confirm size, rental period, weight allowance and rates.
-6. **Service areas**: from his Jobber site (Stafford, Fredericksburg, Spotsylvania, Prince William,
-   Fairfax, Alexandria, Arlington, Loudoun, Richmond). Confirm Richmond and Loudoun.
-7. **Holiday giveaway bar** (`src/components/Giveaway.jsx`) hides itself after Dec 24, 2026.
-8. **Live FAQ page**: not a ReviewSend client yet. When he signs, add the `/questions` rewrite.
+2. Confirmed Dec 22: email Jamilcc@millymilestllc.com, owner named as Jamil / "Milly", Black-owned,
+   Richmond and Loudoun served. Dump trailer rental prices left blank for now.
+3. **Holiday giveaway bar** (`src/components/Giveaway.jsx`) hides itself after Dec 24, 2026.
+4. **Live FAQ page**: not a ReviewSend client yet. When he signs, add the `/questions` rewrite.
 
 ## Photos
 All photos are real job photos Milly posted on his Google Business Profile (a shipping label in

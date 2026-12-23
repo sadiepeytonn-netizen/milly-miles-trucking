@@ -23,7 +23,7 @@ export default function About() {
       <section className="section">
         <div className="container split__inner">
           <Reveal className="prose">
-            <p className="lead">Milly Miles Trucking has been hauling since {business.since}. The promise is painted right on the trailer: you call, we haul.</p>
+            <p className="lead">Milly Miles Trucking is owned and run by Jamil, who most customers know as Milly. It has been hauling since {business.since}. The promise is painted right on the trailer: you call, we haul.</p>
             <p>Milly and his crew handle everything from single-item pickups to whole-house cleanouts, yard and storm debris, construction leftovers, sheds, hot tubs, deliveries and moving help, across Stafford, Fredericksburg and Northern Virginia.</p>
             <p>Customers mention the same things again and again in reviews: the crew is on time, polite and respectful, prices are fair and upfront, and communication is easy. That is the whole business model. It has earned Milly Miles Trucking {business.googleReviewCount} Google reviews, every one of them five stars.</p>
             <p>Milly Miles Trucking is a Black-owned business, proud to serve the communities it calls home. Usable items go to donation drop-offs when it makes sense, and everything else is disposed of properly.</p>

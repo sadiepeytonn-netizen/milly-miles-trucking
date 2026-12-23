@@ -57,9 +57,10 @@ Sitemap: ${SITE_URL}/sitemap.xml
 const svcLines = services.map(s => `- [${s.name}](${SITE_URL}/services/${s.slug}): ${s.short}`).join('\n')
 const llms = `# ${business.name}
 
-> Junk removal and hauling company based in Stafford, Virginia, in business since ${business.since}. Owner-run by Milly and his crew. Services: junk removal, furniture and mattress removal, appliance removal, garage/basement/attic/estate/storage-unit cleanouts, construction and demolition debris, yard waste and storm debris (plus gutter cleaning), shed and hot tub removal, same-day curbside pickup, delivery and hauling (mulch, soil, gravel, safes), moving help and hourly labor, and dump trailer rental. Same-day service currently available in Stafford and Woodbridge. Rated ${business.googleRating.toFixed(1)} stars from ${business.googleReviewCount} Google reviews (all five stars). Black-owned business.
+> Junk removal and hauling company based in Stafford, Virginia, in business since ${business.since}. Owned and run by Jamil ("Milly") and his crew. Services: junk removal, furniture and mattress removal, appliance removal, garage/basement/attic/estate/storage-unit cleanouts, construction and demolition debris, yard waste and storm debris (plus gutter cleaning), shed and hot tub removal, same-day curbside pickup, delivery and hauling (mulch, soil, gravel, safes), moving help and hourly labor, and dump trailer rental. Same-day service currently available in Stafford and Woodbridge. Rated ${business.googleRating.toFixed(1)} stars from ${business.googleReviewCount} Google reviews (all five stars). Black-owned business.
 
 - Phone (call or text): ${business.phone}
+- Email: ${business.email}
 - Book online: ${business.bookingUrl}
 - Hours: ${business.hours.map(h => `${h.label} ${h.text}`).join('; ')}
 - Payment: ${business.payments.join(', ')}

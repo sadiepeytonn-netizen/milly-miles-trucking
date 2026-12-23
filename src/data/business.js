@@ -9,15 +9,16 @@ const CID = '5087002803685234017'
 export const business = {
   name: 'Milly Miles Trucking',
   legalName: 'Milly Miles Trucking LLC',
-  owner: 'Milly',
+  owner: 'Jamil “Milly”',
+  ownerFirst: 'Jamil',
+  ownerNick: 'Milly',
   tagline: 'You call, we haul.',
   slogan: 'You call, we haul.',
   since: 2021,
   phone: '(703) 220-3486',
   phoneHref: 'tel:+17032203486',
   smsHref: 'sms:+17032203486',
-  // TODO: confirm Milly's email (the Jobber site hides it). Not shown until confirmed.
-  email: '',
+  email: 'Jamilcc@millymilestllc.com',
   hoursText: 'Mon–Fri 8 AM–5 PM · Sat & Sun 8 AM–2 PM',
   hoursShort: '7 days a week',
   hours: [

@@ -93,7 +93,7 @@ export default function Home() {
           <Reveal className="split__copy" delay={100}>
             <p className="eyebrow">Local, owner-run</p>
             <h2 id="intro-title" className="section__title">Milly and his crew show up, do the heavy work and leave it clean.</h2>
-            <p>Milly Miles Trucking has been hauling junk around Stafford and Northern Virginia since {business.since}. It is a local, Black-owned business run by Milly himself, with a crew customers keep describing the same way: on time, polite, respectful and quick.</p>
+            <p>Milly Miles Trucking has been hauling junk around Stafford and Northern Virginia since {business.since}. It is a local, Black-owned business run by owner Jamil, better known as Milly, with a crew customers keep describing the same way: on time, polite, respectful and quick.</p>
             <p>We are upfront about price, we communicate, and we treat your home like it matters. That is how you end up with {business.googleReviewCount} five-star reviews and not one under that.</p>
             <Link to="/about" className="btn btn--dark">About Milly Miles</Link>
           </Reveal>
