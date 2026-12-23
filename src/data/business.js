@@ -2,7 +2,7 @@
 // block, sitemap and llms.txt picks it up on the next build.
 // Sources: Google Business Profile, millymilestrucking.jobbersites.com, Instagram
 // @millymiles_trucking and Thumbtack (all checked Dec 18, 2026).
-export const SITE_URL = 'https://milly-miles-trucking.vercel.app'
+export const SITE_URL = 'https://millymilestllc.com'
 
 const CID = '5087002803685234017'
 
